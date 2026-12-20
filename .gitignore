@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# WoW saved variables / WTF data (never commit account data)
+WTF/
+*.bak
+
+# Release packaging output
+*.zip
+.release/
+
+# Claude Code local settings
+.claude/settings.local.json

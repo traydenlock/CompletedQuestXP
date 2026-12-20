@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Completed Quest XP
+## Notes: Shows the total XP you'll get from turning in the completed quests in your quest log.
+## Author: Traydenlock
+## Version: 1.0.0
+## SavedVariables: CompletedQuestXPDB
+
+CompletedQuestXP.lua
