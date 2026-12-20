@@ -2,9 +2,6 @@
 
 A small World of Warcraft addon for the **WoW Forever** client that shows how much XP you'll get from turning in the completed quests currently in your quest log.
 
-![Completed Quest XP screenshot](screenshots/main.png)
-<!-- TODO: add screenshots to the screenshots/ folder -->
-
 ## Features
 
 - **XP total:** a small, movable text box, e.g. `Quest XP: 4,200 (35%)`. The percentage is how much of your current level that XP would fill.
