@@ -42,7 +42,7 @@ Only install one version at a time. Each version uses the same folder name and k
 
 | XP box | Tooltip | Chat alert |
 |---|---|---|
-| ![XP box](screenshots/xp-box.jpg) | ![Tooltip](screenshots/tooltip.jpg) | ![Chat alert](screenshots/chat-alert.jpg) |
+| ![XP box](screenshots/xp-box.jpg) | ![Mouseover Tooltip](screenshots/tooltip.jpg) | ![Chat alert](screenshots/chat-alert.jpg) |
 
 ## Known limitations
 
